@@ -1,0 +1,30 @@
+header{
+    background: url(bg-1.jpg) no-repeat center/cover;
+    height: 1000px;
+}
+li a{
+    color: black;
+    font-size: 25px;
+    transition: 3s;
+}
+li a:hover{
+    border-bottom: 5px solid aqua;
+}
+.one{
+    border: 2px solid gainsboro;
+    padding-left: 70px;
+    padding-right: 70px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+span{
+    color: #00B2A0;
+}
+label{
+    color: #00B2A0;
+    font-size: 20px;
+}
+footer{
+    background-color: #00B2A0;
+    height: 150px;
+}
